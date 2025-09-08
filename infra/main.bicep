@@ -298,7 +298,9 @@ resource chunksContainer 'Microsoft.Storage/storageAccounts/blobServices/contain
 }
 
 // ----------------------------------------------------
-// Role assignments
+// RBAC Role assignments - All automated in this deployment
+// These assignments enable secure service-to-service communication
+// without requiring manual role assignment steps
 // ----------------------------------------------------
 
 // Assign 'Cognitive Services OpenAI User' role to App Service to call OpenAI
